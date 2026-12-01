@@ -1,0 +1,215 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>For My Sinu ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Floating hearts background -->
+    <div class="hearts" id="hearts"></div>
+
+    <!-- Background Music -->
+    <audio id="music" loop>
+        <source src="romentic-song.mp3" type="audio/mpeg">
+    </audio>
+
+
+    <!-- PAGE 1: SURPRISE OPENING -->
+
+    <section class="page active" id="page1">
+
+        <div class="glass-card">
+
+            <div class="big-heart">❤️</div>
+
+            <p class="small-heading">A LITTLE SURPRISE FOR SOMEONE SPECIAL</p>
+
+            <h1>Hey My Sinu! 💗</h1>
+
+            <p class="intro">
+                I have something special for you.
+                Something made with all my love.
+            </p>
+
+            <p class="intro">
+                Are you ready to open your little surprise?
+            </p>
+
+            <button onclick="startSurprise()">
+                Open Your Surprise 🎁
+            </button>
+
+            <p class="bottom-text">Made with all my love, just for you ❤️</p>
+
+        </div>
+
+    </section>
+
+
+    <!-- PAGE 2: BIRTHDAY CELEBRATION -->
+
+    <section class="page" id="page2">
+
+        <div class="birthday-content">
+
+            <p class="small-heading">TODAY IS YOUR SPECIAL DAY</p>
+
+            <h1 class="birthday-title">
+                Happy Birthday<br>
+                <span>My Sinu ❤️</span>
+            </h1>
+
+            <div class="cake">🎂</div>
+
+            <p class="birthday-message">
+                May your smile always shine brighter than the stars.
+                May every dream of yours come true.
+                And may life give you countless reasons to smile.
+            </p>
+
+            <h2>You deserve all the happiness in this world! 💕</h2>
+
+
+            <!-- PHOTO GALLERY -->
+
+            <div class="photo-gallery">
+
+                <div class="photo-frame">
+                    <!-- PHOTO 1: Replace this src with your photo URL -->
+                    <img src="photo1.jpg" alt="Our special memory">
+                    <p>Our Beautiful Memory ❤️</p>
+                </div>
+
+                <div class="photo-frame">
+                    <!-- PHOTO 2: Replace this src with your photo URL -->
+                    <img src="photo2.jpg" alt="My favourite memory">
+                    <p>My Favourite Smile 💗</p>
+                </div>
+
+                <div class="photo-frame">
+                    <!-- PHOTO 3: Replace this src with your photo URL -->
+                    <img src="photo3.jpg" alt="A special moment">
+                    <p>Forever Special ✨</p>
+                </div>
+
+            </div>
+
+            <p class="photo-note">
+                Every picture has a story, and every story has you.
+            </p>
+
+            <button onclick="nextPage(3)">
+                There Is Something I Want To Tell You 💌
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- PAGE 3: EMOTIONAL LOVE LETTER -->
+
+    <section class="page" id="page3">
+
+        <div class="letter-card">
+
+            <div class="letter-decoration">💌</div>
+
+            <p class="letter-subtitle">A LETTER FROM MY HEART</p>
+
+            <h1>For My Sinu ❤️</h1>
+
+            <div class="letter-body">
+
+                <p>My Dearest Sinu, ❤️</p>
+
+                <p>
+                    Pata hai Sinu, kabhi-kabhi sochta hoon ki
+                    kaash main aaj tumhare paas hota.
+                    Tumhare saamne baithkar tumhe birthday wish karta,
+                    tumhari smile dekhta aur tumhare saath
+                    ye special day celebrate karta.
+                </p>
+
+                <p>
+                    Lekin chahe hum kitni bhi door kyun na hon,
+                    meri feelings tumse kabhi door nahi ho sakti.
+                    Distance sirf humare beech ki jagah ko badha sakta hai,
+                    mere dil mein tumhari jagah ko nahi. ❤️
+                </p>
+
+                <p>
+                    Sinu, jab-jab tum akeli mehsoos karogi,
+                    yaad rakhna ki main hamesha tumhare saath hoon.
+                    Jab bhi tum apni aankhein band karogi,
+                    mujhe apne saamne paogi.
+                </p>
+
+                <p>
+                    Jab tumhare chehre par smile hogi,
+                    samajhna meri khushi bhi usmein shamil hai.
+                    Aur jab kabhi aankhon mein aansu hon,
+                    toh bas itna yaad rakhna ki tumhe
+                    akela mehsoos karne ki zaroorat nahi hai.
+                </p>
+
+                <p>
+                    Kaash main is waqt tumhara haath pakad sakta,
+                    tumhe gale laga sakta aur dheere se keh sakta:
+                    "Happy Birthday, meri Sinu.
+                    Tum mere liye bahut special ho."
+                </p>
+
+                <p>
+                    Main promise nahi karunga ki har din perfect hoga,
+                    lekin itna zaroor kehna chahta hoon ki
+                    meri taraf se tumhare liye pyaar,
+                    care aur respect hamesha rahegi.
+                </p>
+
+                <p>
+                    Aaj tumhara birthday hai, isliye meri bas ek wish hai:
+                    tum hamesha khush raho, tumhare saare sapne poore hon,
+                    aur tumhari aankhon mein kabhi udaasi na aaye.
+                </p>
+
+                <p>
+                    Chahe main tumse kitna bhi door rahoon,
+                    mere dil ki sabse khoobsurat jagah par
+                    tum hamesha rahogi.
+                </p>
+
+                <p class="last-lines">
+                    Happy Birthday Once Again, My Love! ❤️
+                    <br><br>
+                    Distance may keep us apart,
+                    but my heart is always with you.
+                </p>
+
+                <p class="signature">
+                    Forever yours,<br>
+                    Your Vishal ❤️
+                </p>
+
+            </div>
+
+            <div class="letter-footer">
+                Made with endless love for Sinu 💗
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
